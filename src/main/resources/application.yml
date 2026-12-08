@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: concurrency-mastery
+  threads:
+    virtual:
+      enabled: false # Projede platform thread ile virtual thread farkını karşılaştırmak için dinamik executor'lar da tanımlayacağız
+
+logging:
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%15.15t] %-5level %logger{36} - %msg%n"
+
